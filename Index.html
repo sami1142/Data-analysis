@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Data Analysis Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📊 Monthly Sales Data Analysis</h1>
+
+    <div class="stats">
+      <div class="card">
+        <h2>Total Sales</h2>
+        <p id="totalSales">$0</p>
+      </div>
+      <div class="card">
+        <h2>Average Sales</h2>
+        <p id="avgSales">$0</p>
+      </div>
+      <div class="card">
+        <h2>Highest Month</h2>
+        <p id="maxMonth">-</p>
+      </div>
+      <div class="card">
+        <h2>Lowest Month</h2>
+        <p id="minMonth">-</p>
+      </div>
+    </div>
+
+    <canvas id="salesChart" width="600" height="300"></canvas>
+
+    <footer>
+      <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
